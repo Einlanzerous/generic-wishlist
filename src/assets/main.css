@@ -1,0 +1,34 @@
+@import url('https://rsms.me/inter/inter.css');
+
+@import "tailwindcss";
+
+#app {
+    width: 100%;
+}
+
+html {
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+    color-scheme: light dark;
+}
+.sortable-ghost {
+    opacity: 0.4;
+    background-color: #3b82f6;
+}
+.sortable-chosen {
+    cursor: grabbing;
+}
+#toast {
+    transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+[contenteditable]:focus {
+    outline: none;
+    box-shadow: none;
+}
+/* For Tailwind JIT to recognize dark class on html element */
+:root.dark {}
+
+::selection {
+    background-color: #818cf8;
+    color: white;
+}
